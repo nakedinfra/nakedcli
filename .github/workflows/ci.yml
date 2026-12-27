@@ -1,0 +1,11 @@
+name: NakedCLI CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Python deps
+        run: pip install pyyaml cryptography
+      - name: Run CLI E2E test suite
+        run: python3 tests/test_nakedcli_e2e.py

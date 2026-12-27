@@ -1,0 +1,18 @@
+server: server-01
+
+applications:
+  nakedkv:
+    image: naughtcrash/nakedkv@v1.0.0
+    cpu: 4
+    memory: 8GiB
+    network: internal
+
+  nakedproxy:
+    image: naughtcrash/nakedproxy@v1.0.0
+    cpu: 0.5
+    memory: 512MiB
+    network: internal
+
+networks:
+  internal:
+    type: private
