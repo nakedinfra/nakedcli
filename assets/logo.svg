@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="NakedCLI logo">
+  <defs>
+    <linearGradient id="bg_nakedcli" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1320"/>
+      <stop offset="100%" stop-color="#141C2E"/>
+    </linearGradient>
+    <linearGradient id="acc_nakedcli" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+    <radialGradient id="glow_nakedcli" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg_nakedcli)"/>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#glow_nakedcli)"/>
+  <rect x="10" y="10" width="236" height="236" rx="50" fill="none" stroke="url(#acc_nakedcli)" stroke-opacity="0.45" stroke-width="3"/>
+  <rect x="24" y="24" width="208" height="208" rx="38" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5"/>
+  <!-- Terminal prompt inside package frame -->
+  <rect x="52" y="60" width="152" height="136" rx="22" fill="#0B1120" stroke="url(#acc_nakedcli)" stroke-width="8"/>
+  <line x1="52" y1="92" x2="204" y2="92" stroke="url(#acc_nakedcli)" stroke-opacity="0.45" stroke-width="4"/>
+  <circle cx="78" cy="76" r="5" fill="#4ADE80"/>
+  <circle cx="96" cy="76" r="5" fill="#4ADE80" fill-opacity="0.55"/>
+  <circle cx="114" cy="76" r="5" fill="#4ADE80" fill-opacity="0.3"/>
+  <path d="M82 120 L114 142 L82 164" fill="none" stroke="url(#acc_nakedcli)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="128" y1="164" x2="172" y2="164" stroke="#4ADE80" stroke-width="11" stroke-linecap="round"/>
+</svg>

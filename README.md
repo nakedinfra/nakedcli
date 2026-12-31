@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="NakedCLI logo" width="128" height="128" />
+</p>
+
 # NakedCLI (`naked`)
 
 Unified management CLI, `.naked` package format, and SPARK/Ada protocol/admission core for deploying and managing bare-metal Naked applications (`NakedKV`, `NakedProxy`, `NakedWebSocket`) on **NakedHyper**.
